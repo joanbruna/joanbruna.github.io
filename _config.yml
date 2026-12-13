@@ -7,6 +7,7 @@ description: >-
 url: "https://joanbruna.github.io"
 baseurl: ""
 lang: en
+tagline: Courant Institute & Center for Data Science, NYU
 # Visual design: the stylesheet assets/css/design-<design>.css
 design: a
 
