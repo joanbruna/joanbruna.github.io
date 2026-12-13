@@ -1,0 +1,63 @@
+# Site settings ---------------------------------------------------------------
+title: Joan Bruna
+description: >-
+  Joan Bruna — Professor of Computer Science, Data Science and Mathematics (affiliated)
+  at the Courant Institute and the Center for Data Science, New York University.
+  Co-director of the Center for Mathematics and AI at Courant (MAIC).
+url: "https://joanbruna.github.io"
+baseurl: ""
+lang: en
+# Visual design: the stylesheet assets/css/design-<design>.css
+design: a
+
+author:
+  name: Joan Bruna
+  position: Professor of Computer Science, Data Science and Mathematics (affiliated)
+  affiliation: Courant Institute & Center for Data Science, New York University
+  # Optional profile photo: put the image at assets/img/profile.jpg and set:
+  # photo: /assets/img/profile.jpg
+  photo:
+  links:
+    - name: CV
+      url: /files/cv.pdf
+    - name: Google Scholar
+      url: https://scholar.google.com/citations?user=L4bNmsMAAAAJ&hl=en
+    - name: GitHub
+      url: https://github.com/joanbruna
+    - name: MAIC
+      url: https://maic.courant.nyu.edu/
+
+# Navigation (order matters) --------------------------------------------------
+nav:
+  - title: Publications
+    url: /publications/
+  - title: Group
+    url: /group/
+  - title: Teaching
+    url: /teaching/
+  - title: Talks
+    url: /talks/
+  - title: Book
+    url: /book/
+  - title: Bio
+    url: /bio/
+  - title: Prospective Students
+    url: /prospective/
+  - title: CV
+    url: /files/cv.pdf
+
+# Build -----------------------------------------------------------------------
+markdown: kramdown
+permalink: pretty
+timezone: America/New_York
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - README.md
+  - CLAUDE.md
+  - CHANGELOG.md
+  - scripts/
+  - Gemfile
+  - Gemfile.lock
+  - vendor/

@@ -1,0 +1,15 @@
+# Talks with recordings, newest first. Fields: title, event, date, place, links (list of {label, url}).
+- event: MSRI Summer School — Mathematics of Deep Learning
+  date: Aug 2019
+  place: Seattle
+  links:
+    - { label: Part 1, url: "https://www.youtube.com/watch?v=ImQ0YHryxfg" }
+    - { label: Part 2, url: "https://www.youtube.com/watch?v=8P6FLdNh7xo&list=PLTPQEx-31JXhguCush5J7OGnEORofoCW9&index=19" }
+    - { label: Part 3, url: "https://www.youtube.com/watch?v=iJGq-vcETUQ&list=PLTPQEx-31JXhguCush5J7OGnEORofoCW9&index=20" }
+    - { label: Part 4, url: "https://www.youtube.com/watch?v=7TXaQz6jSuM&list=PLTPQEx-31JXhguCush5J7OGnEORofoCW9&index=23" }
+    - { label: Part 5, url: "https://www.youtube.com/watch?v=00c168rl-TA&list=PLTPQEx-31JXhguCush5J7OGnEORofoCW9&index=24" }
+- event: MIFODS Workshop on Deep Learning and Nonconvex Optimization
+  date: Jan 2019
+  place: MIT
+  links:
+    - { label: Video, url: "https://www.youtube.com/watch?v=Zxky2vSxrcI&list=PLpuGiWaHpPC2LBwHTYZM4Z48WeLVnTTko&index=7&t=911s" }

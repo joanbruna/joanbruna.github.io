@@ -1,0 +1,22 @@
+---
+layout: default
+title: Group
+---
+<section aria-labelledby="phd-h">
+  <h2 id="phd-h">PhD students</h2>
+  <ul class="people">{% for m in site.data.group.phd %}{% include person.html m=m %}{% endfor %}</ul>
+</section>
+<section aria-labelledby="pd-h">
+  <h2 id="pd-h">Postdocs and fellows</h2>
+  <ul class="people">{% for m in site.data.group.postdocs %}{% include person.html m=m %}{% endfor %}</ul>
+</section>
+<section aria-labelledby="al-h">
+  <h2 id="al-h">Alumni</h2>
+  <ul class="people people-compact">{% for m in site.data.group.alumni %}{% include person.html m=m %}{% endfor %}</ul>
+</section>
+<section aria-labelledby="sp-h">
+  <h2 id="sp-h">Sponsors</h2>
+  <p>I am thankful for the generous financial support of the following institutions:</p>
+  <ul class="inline-list">{% for s in site.data.group.sponsors %}<li>{{ s }}</li>{% endfor %}</ul>
+</section>
+<p class="note">Interested in joining the group? See the <a href="{{ '/prospective/' | relative_url }}">information for prospective students</a>.</p>

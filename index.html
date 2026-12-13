@@ -1,0 +1,77 @@
+---
+layout: default
+title: Joan Bruna
+hide_title: true
+---
+<section class="hero">
+  {%- if site.author.photo %}
+  <img class="avatar" src="{{ site.author.photo | relative_url }}" alt="Portrait of {{ site.author.name }}" width="168" height="168">
+  {%- endif %}
+  <div class="hero-text">
+    <h1 class="name">{{ site.author.name }}</h1>
+    <p class="role">Professor of Computer Science, Data Science and Mathematics (affiliated)<br>
+      <a href="https://cims.nyu.edu/">Courant Institute</a> &amp; <a href="https://cds.nyu.edu/">Center for Data Science</a>, New York University</p>
+    <p class="role">Co-Director, <a href="https://maic.courant.nyu.edu/">Center for Mathematics and AI at Courant (MAIC)</a></p>
+    <ul class="quick-links" aria-label="Profiles">
+      {%- for l in site.author.links %}
+      <li><a href="{{ l.url | relative_url }}">{{ l.name }}</a></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="prose" aria-label="About">
+{% capture about %}
+I am a Full Professor of Computer Science, Data Science and Mathematics (affiliated) at the Courant Institute and the Center for Data Science, New York University, and co-director, with Vlad Vicol, of [MAIC](https://maic.courant.nyu.edu/), the Center for Mathematics and AI at Courant. At MAIC we bring mathematics and AI together: to advance mathematical discovery with AI systems, and to make these systems an object of scientific inquiry.
+
+I belong to the [CILVR](https://wp.nyu.edu/cilvr/) (Computational Intelligence, Learning, Vision and Robotics) group and I co-founded the [MaD](https://cds.nyu.edu/mad) (Math and Data) group. I am also a Visiting Scholar at the [Flatiron Institute](https://www.simonsfoundation.org/flatiron/) (Simons Foundation), at the Center for Computational Mathematics, where I spent my 2025–26 sabbatical. During Spring 2020 I was a Member of the [Institute for Advanced Study](https://www.ias.edu), part of the [Special Year on Optimization, Statistics and Theoretical Machine Learning](https://www.math.ias.edu/sp/Optimization_Statistics_and_Theoretical_Machine_Learning).
+
+My research interests touch several areas of Machine Learning, Signal Processing and High-Dimensional Statistics. I am particularly interested in the mathematical foundations of ML, covering optimization, representation and statistical aspects and their interplay. I am also interested in developing applications to computational science, in areas such as geophysics or climate modeling.
+{% endcapture %}
+{{ about | markdownify }}
+</section>
+
+{%- assign award = site.data.publications | where_exp: "p", "p.note contains 'Best Paper'" | first %}
+{%- if award %}
+<aside class="highlight" aria-label="Highlight">
+  <p class="highlight-label">{{ award.venue }} · {{ award.note }}</p>
+  <p class="highlight-title"><a href="https://arxiv.org/abs/{{ award.arxiv }}">{{ award.title }}</a></p>
+  <p class="highlight-authors">{{ award.authors | replace: 'Joan Bruna', '<span class="me">Joan Bruna</span>' }}</p>
+</aside>
+{%- endif %}
+
+<section aria-labelledby="news-h">
+  <div class="section-head">
+    <h2 id="news-h">News</h2>
+    <a class="more" href="{{ '/news/' | relative_url }}">All news →</a>
+  </div>
+  <ul class="news">
+    {%- for n in site.data.news limit: 6 %}
+    {% include news-item.html n=n %}
+    {%- endfor %}
+  </ul>
+</section>
+
+<section aria-labelledby="recent-h">
+  <div class="section-head">
+    <h2 id="recent-h">Recent publications</h2>
+    <a class="more" href="{{ '/publications/' | relative_url }}">All {{ site.data.publications.size }} publications →</a>
+  </div>
+  <ol class="pubs">
+    {%- for p in site.data.publications limit: 6 %}
+    {% include pub.html p=p %}
+    {%- endfor %}
+  </ol>
+</section>
+
+<section aria-labelledby="book-h">
+  <h2 id="book-h">Book</h2>
+  <div class="book-card">
+    <div class="book-spine" aria-hidden="true"><span>GDL</span></div>
+    <div>
+      <p class="book-title"><a href="{{ '/book/' | relative_url }}">Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges</a></p>
+      <p class="book-meta">with Michael Bronstein, Taco Cohen and Petar Veličković · MIT Press</p>
+      <p class="book-links"><a class="chip" href="https://arxiv.org/abs/2104.13478">Draft on arXiv</a></p>
+    </div>
+  </div>
+</section>

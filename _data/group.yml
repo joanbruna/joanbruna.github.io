@@ -1,0 +1,119 @@
+# Group members. Fields: name, url (optional), years (optional), note (optional).
+
+phd:
+  - name: Noah Amsel
+    url: https://noahamsel.github.io
+    years: 2022–
+    note: co-advised with Chris Musco
+  - name: Evan Dogariu
+    years: 2024–
+  - name: Qi Liu
+    years: 2025–
+  - name: Clark Miyamoto
+  - name: Gordon Dai
+    note: co-advised with Hua Shen
+
+postdocs:
+  - name: Sibylle Marcotte
+    years: 2026–
+
+alumni:
+  - name: Gilad Yehudai
+    url: https://sites.google.com/view/gyehudai/home
+    years: 2024–2026
+    note: Postdoc
+  - name: Chris Pedersen
+    url: https://chris-pedersen.github.io/
+    years: 2022–2025
+    note: part of M²LInES
+  - name: Karl Otness
+    url: https://www.karlotness.com/
+    years: 2019–2025
+    note: PhD, co-advised with Benjamin Peherstorfer
+  - name: Lei Chen
+    url: https://leichen2018.github.io/
+    years: 2020–2025
+    note: PhD → Two Sigma
+  - name: Carles Domingo
+    url: https://cims.nyu.edu/~cd2754/
+    years: 2019–2024
+    note: PhD → MSR Cambridge
+  - name: Loucas Pillaud-Vivien
+    years: 2022–2024
+    note: part of NSF-MoDL
+  - name: Cédric Gerbelot
+    years: 2022–2024
+    note: part of NSF-MoDL
+  - name: Aaron Zweig
+    url: https://aaronzweig.github.io/
+    years: 2018–2023
+    note: PhD → Postdoc, Columbia
+  - name: David Brandfonbrener
+    url: https://davidbrandfonbrener.github.io/
+    years: 2018–2023
+    note: PhD → Meta
+  - name: Samy Jelassi
+    url: https://sjelassi.github.io
+    years: 2018–2023
+    note: PhD (Princeton ORFE) → Harvard Kempner Institute
+  - name: Min Jae Song
+    url: https://mjsong32.github.io/
+    years: 2018–2023
+    note: PhD, co-advised with Oded Regev → University of Washington
+  - name: Zhengdao Chen
+    url: https://cims.nyu.edu/~chenzh/index.html
+    years: 2018–2022
+    note: PhD → Google
+  - name: Alberto Bietti
+    url: http://alberto.bietti.me
+    years: 2020–2022
+    note: Postdoc → Flatiron Institute
+  - name: Cinjon Resnick
+    url: http://cinjon.com/
+    years: 2017–2022
+    note: PhD, co-advised with Kyunghyun Cho
+  - name: Yossi Arjevani
+    url: https://scholar.google.co.il/citations?user=mgVLJ8MAAAAJ&hl=en
+    years: 2019–2021
+    note: Postdoc → Assistant Professor, Hebrew University
+  - name: Francis Williams
+    url: https://www.fwilliams.info/
+    years: 2018–2021
+    note: PhD, co-advised with Denis Zorin → NVIDIA
+  - name: Luca Venturi
+    url: https://cims.nyu.edu/~venturi/
+    years: 2017–2021
+    note: PhD → Research Scientist, Meta
+  - name: Arthur Mensch
+    url: https://www.linkedin.com/in/arthur-mensch-2534b362/?locale=en_US
+    years: 2019
+    note: Visiting postdoc
+  - name: Thomas Moreau
+    url: https://tommoral.github.io/about.html
+    years: 2017
+    note: Visiting postdoc
+  - name: Matthew Trager
+    url: https://www.matthewtrager.com
+    years: 2018–2020
+    note: Postdoc → Amazon AI
+  - name: Alex Nowak
+    note: → PhD, INRIA Paris
+  - name: Lisha Li
+    note: → CEO, Rosebud AI
+  - name: Pau Riba
+    note: → PhD, Caltech
+  - name: Victor Garcia
+    note: → PhD, University of Amsterdam
+  - name: Gaspar Rochette
+    note: → PhD, ENS Ulm
+  - name: David Folque
+    note: → MSc, London
+
+sponsors:
+  - National Science Foundation
+  - Alfred P. Sloan Foundation
+  - Google
+  - Samsung Research
+  - Samsung Electronics
+  - Capital One
+  - Schmidt Futures

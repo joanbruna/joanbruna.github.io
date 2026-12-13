@@ -1,0 +1,17 @@
+# arXiv ids that the weekly sync should NOT add to _data/publications.yml.
+# These were not on the publications list of the Courant page when the site was created
+# (workshop versions, early versions of listed papers, the book draft, or papers withdrawn in spirit).
+# Delete a line here and run `python3 scripts/sync_publications.py --add-new` to add one.
+2202.06460  # Simultaneous Transport Evolution for Minimax Equilibria on Measures (arXiv comment: error in proof)
+2112.00950  # Quantile Filtered Imitation Learning (NeurIPS 2021 Offline RL workshop)
+2111.12865  # Multi-fidelity Stability for Graph Representation Learning
+2110.08252  # A Rate-Distortion Framework for Explaining Black-box Model Decisions
+2104.13478  # Geometric Deep Learning book draft (shown on the Book page)
+2103.06234  # Symmetry Breaking in Symmetric Tensor Decomposition
+2102.00863  # Self-Supervised Equivariant Scene Synthesis from Video
+2011.05787  # Learned Equivariant Rendering without Transformation Supervision (NeurIPS 2020 workshop)
+1904.12935  # Advancing GraphSAGE with A Data-Driven Node Sampling (ICLR 2019 workshop)
+1706.01338  # Understanding LISTA with matrix factorization (early version of 1609.00285)
+1610.08927  # Voice Conversion using Convolutional Neural Networks (MLSS 2016)
+1504.02518  # Unsupervised Feature Learning from Temporal Data (overlaps 1412.6056)
+1412.7022   # Audio Source Separation with Discriminative Scattering Networks

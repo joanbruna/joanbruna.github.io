@@ -1,0 +1,45 @@
+/* Design A2 — Poster / colour in type: warm paper throughout, colour carried by giant type. */
+@import url("design-a.css");
+
+/* Hero: no colour block; the name runs edge to edge in two colours */
+.hero { background: none; padding-top: clamp(2rem, 5vw, 4rem); padding-bottom: 2.5rem; border-bottom: 3px solid var(--ink); }
+.hero::after { display: none; }
+.hero::before { width: clamp(7rem, 16vw, 15rem); right: calc(50vw - 50% + clamp(1.25rem, 4vw, 3rem)); top: 2.5rem; background: var(--mango); }
+.name {
+  font-size: clamp(6rem, 29vw, 27rem); line-height: .78; letter-spacing: -.07em; margin-left: -.06em;
+  color: var(--flamingo);
+}
+.name::first-line { color: var(--flamingo); }
+.role { color: var(--ink); }
+.role a:hover, .hero a:hover { color: var(--flamingo); }
+.quick-links a { background: none; color: var(--ink); box-shadow: inset 0 0 0 3px var(--ink); }
+.quick-links a:hover { background: var(--lagoon); color: var(--ink); }
+.quick-links li:first-child a { background: var(--ink); color: var(--paper); }
+
+/* Section titles: bigger, numbered, each in its own colour */
+main { counter-reset: sec; }
+main > section h2 { font-size: clamp(3.2rem, 10vw, 8.75rem); line-height: .82; letter-spacing: -.06em; }
+main > section > h2::before, main > section > .section-head > h2::before {
+  counter-increment: sec; content: counter(sec, decimal-leading-zero);
+  display: block; font-size: .9rem; letter-spacing: .12em; line-height: 1; margin-bottom: .9rem; color: var(--ink);
+}
+.prose h2::before, main > section.year-group > h2::before { content: none !important; }
+
+/* The award highlight becomes a big typographic statement with a mango rule */
+.highlight { background: none; margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; border-top: 18px solid var(--mango); border-bottom: 3px solid var(--ink); }
+.highlight-title { font-size: clamp(2.2rem, 5.6vw, 4.6rem); max-width: 18ch; }
+.highlight-title a:hover { color: var(--flamingo); }
+.highlight-label { color: var(--papaya); }
+
+/* Page titles: larger still, with a mango dot */
+.page-title { font-size: clamp(3.25rem, calc(min(100vw - 2.5rem, var(--wide) - 6rem) * 1.9 / var(--chars, 8)), 15rem); line-height: .8; margin-left: -.05em; }
+.page-title::after { content: ""; display: inline-block; width: .16em; height: .16em; border-radius: 50%; background: var(--mango); margin-left: .04em; }
+[data-page="publications"] .page-title { color: var(--lagoon); }
+[data-page="group"] .page-title { color: var(--papaya); }
+[data-page="teaching"] .page-title { color: var(--ultramarine); }
+[data-page="book"] .page-title { color: var(--lagoon); }
+
+/* Lighter cards: the colour is in the type */
+.book-card { background: none; }
+.book-spine { background: var(--flamingo); color: var(--paper); }
+.person { background: none; }

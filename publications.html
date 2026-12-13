@@ -1,0 +1,58 @@
+---
+layout: default
+title: Publications
+description: Publications of Joan Bruna, newest first.
+scripts: [/assets/js/publications.js]
+---
+{%- assign groups = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+<p class="lede">{{ site.data.publications.size }} papers, newest first. Citation counts are on
+  <a href="https://scholar.google.com/citations?user=L4bNmsMAAAAJ&amp;hl=en&amp;view_op=list_works&amp;sortby=pubdate">Google Scholar</a>.</p>
+
+<div class="pub-tools">
+  <label class="visually-hidden" for="pub-filter">Filter publications</label>
+  <input id="pub-filter" type="search" placeholder="Filter by title, co-author, venue or year" autocomplete="off">
+  <span id="pub-count" class="pub-count" aria-live="polite"></span>
+</div>
+<section id="pubmap-wrap" class="pubmap-wrap" aria-labelledby="map-h" hidden>
+  <div class="section-head">
+    <h2 id="map-h">Research map</h2>
+    <div class="pm-controls" role="group" aria-label="Colour dots by">
+      <span class="pm-controls-label">Colour by</span>
+      <button type="button" data-color-by="theme" aria-pressed="true">Theme</button>
+      <button type="button" data-color-by="year" aria-pressed="false">Year</button>
+    </div>
+  </div>
+  <div id="pubmap" class="pubmap" data-src="{{ '/assets/data/pubmap.json' | relative_url }}"></div>
+  <div id="pubmap-tip" class="pm-tip" role="tooltip" hidden></div>
+  <div id="pubmap-years" class="pm-years" hidden><span class="pm-y0"></span><span class="pm-ramp"></span><span class="pm-y1"></span></div>
+  <div id="pubmap-legend" class="pm-legend" aria-label="Themes: select one to filter"></div>
+  <p class="pm-caption">Each dot is a paper, placed so that papers with similar content sit close together
+    (<a href="https://huggingface.co/allenai/specter2">SPECTER2</a>
+    embeddings of title and abstract, projected to the plane with t-SNE). Dot size grows with citations; the ringed dot is an award-winning paper.
+    Select a theme or type in the filter to highlight papers, and click a dot to open it.</p>
+</section>
+
+<nav class="year-jump" aria-label="Jump to year">
+  {%- for g in groups %}<a href="#y{{ g.name }}">{{ g.name }}</a>{% endfor %}
+</nav>
+
+{%- for g in groups %}
+<section class="year-group" id="y{{ g.name }}">
+  <h2 class="year">{{ g.name }}</h2>
+  <ol class="pubs">
+    {%- for p in g.items %}
+    {% include pub.html p=p %}
+    {%- endfor %}
+  </ol>
+</section>
+{%- endfor %}
+<p id="pub-empty" class="muted" hidden>No publication matches this filter.</p>
+
+<section aria-labelledby="sw-h">
+  <h2 id="sw-h">Software</h2>
+  <ul class="plain">
+    <li><a href="https://github.com/kymatio/kymatio">Kymatio</a>: wavelet scattering transforms in Python, on CPU and GPU.</li>
+    <li><a href="https://github.com/scatnet/scatnet">ScatNet</a>: scattering networks in MATLAB.</li>
+    <li>More code on <a href="https://github.com/joanbruna">GitHub</a>.</li>
+  </ul>
+</section>

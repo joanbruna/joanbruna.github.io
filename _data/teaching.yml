@@ -1,0 +1,76 @@
+# Courses, newest first. Fields: term, course, title, url (optional), label (link text, optional).
+- term: Spring 2025
+  course: DS-GA 1005 / CSCI-GA 2569
+  title: Inference and Representation
+  url: https://joanbruna.notion.site/ir25
+- term: Fall 2024
+  course: CSCI-UA 473
+  title: Fundamentals of Machine Learning
+- term: Spring 2024
+  course: CSCI-GA 3033
+  title: Mathematics of Deep Learning
+  url: https://joanbruna.notion.site/joanbruna/Mathematics-of-DL-2c72610b1a9c401dbf624b3355fa0f2d
+- term: Fall 2022
+  course: DS-GA 1005 / CSCI-GA 2569
+  title: Inference and Representation
+  url: https://ballistic-fender-541.notion.site/IR22-7a52d1b1030f44b5af788191a3ddb27c
+- term: Spring 2022
+  course: CSCI-GA 3033
+  title: Mathematics of Deep Learning
+  url: https://ballistic-fender-541.notion.site/Mathematics-of-Deep-Learning-Spring-22-1fbb28cb14ea4c8caf3e30c1d7e15381
+- term: Fall 2021
+  course: NYU CS
+  title: Deep Learning
+  url: https://bubbly-methane-e7a.notion.site/Deep-Learning-Fall-21-6dbea69b29994c4e88cd12a494e6b01f
+- term: Spring 2021
+  course: CSCI-GA 3033
+  title: Mathematics of Deep Learning
+  url: https://www.notion.so/Math-of-DL-Spring-21-05cd9255f03842489083ec7cbb6338d5
+- term: Fall 2020
+  course: DS-GA 1005 / CSCI-GA 2569
+  title: Inference and Representation
+  url: https://www.notion.so/Inference-and-Representation-623a215febc3461dbc004682484922ad
+- term: Spring 2020
+  course: CSCI-GA 3033
+  title: Mathematics of Deep Learning
+  url: http://mathsdl-spring20.willwhitney.com/
+- term: Spring 2019
+  course: CSCI-GA 3033
+  title: Mathematics of Deep Learning
+  url: /files/math_dlspring19.pdf
+  label: Lecture notes (PDF)
+- term: Fall 2018
+  course: DS-GA 1005 / CSCI-GA 2569
+  title: Inference and Representation
+  url: https://github.com/joanbruna/ir18
+  label: Materials
+- term: Spring 2018
+  course: CSCI-GA 3033
+  title: Mathematics of Deep Learning
+  url: https://joanbruna.github.io/MathsDL-spring18/
+  label: Materials
+- term: Fall 2017
+  course: DS-GA 1005 / CSCI-GA 2569
+  title: Inference and Representation
+  url: https://github.com/joanbruna/ir17
+  label: Materials
+- term: Fall 2016
+  course: DS-GA 1005 / CSCI-GA 2569
+  title: Inference and Representation
+  url: http://inf16nyu.github.io/home
+  label: Materials
+- term: Spring 2016
+  course: Stat 212b, UC Berkeley
+  title: Topics on Deep Learning
+  url: http://joanbruna.github.io/stat212b
+  label: Materials
+- term: Fall 2015
+  course: Stat 153, UC Berkeley
+  title: Introduction to Time Series
+  url: https://bcourses.berkeley.edu/courses/1364346
+  label: Materials
+- term: Spring 2015
+  course: Stat 135, UC Berkeley
+  title: Concepts of Statistics (Mathematical Statistics)
+  url: https://bcourses.berkeley.edu/courses/1301941
+  label: Materials

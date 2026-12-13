@@ -1,0 +1,9 @@
+---
+layout: default
+title: News
+---
+<ul class="news">
+  {%- for n in site.data.news %}
+  {% include news-item.html n=n %}
+  {%- endfor %}
+</ul>

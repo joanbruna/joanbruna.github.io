@@ -1,0 +1,13 @@
+---
+layout: default
+title: Teaching
+---
+<ul class="rows">
+  {%- for c in site.data.teaching %}
+  <li class="row">
+    <span class="row-date">{{ c.term }}</span>
+    <span class="row-main"><span class="row-title">{{ c.title }}</span> <span class="row-sub">{{ c.course }}</span></span>
+    <span class="row-link">{% if c.url %}<a class="chip" href="{{ c.url | relative_url }}">{{ c.label | default: 'Course website' }}</a>{% endif %}</span>
+  </li>
+  {%- endfor %}
+</ul>

@@ -1,0 +1,6 @@
+{%- assign n = include.n -%}
+{%- assign d = n.date | append: '' -%}
+<li class="news-item">
+  <time datetime="{{ d }}">{% if d.size == 4 %}{{ d }}{% else %}{{ d | append: '-01' | slice: 0, 10 | date: '%b %Y' }}{% endif %}</time>
+  <div class="news-text">{{ n.text | markdownify | remove: '<p>' | remove: '</p>' }}</div>
+</li>

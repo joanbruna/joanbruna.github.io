@@ -1,0 +1,14 @@
+---
+layout: default
+title: Talks
+---
+<p class="lede">Selected talks with recordings.</p>
+<ul class="rows">
+  {%- for t in site.data.talks %}
+  <li class="row">
+    <span class="row-date">{{ t.date }}</span>
+    <span class="row-main"><span class="row-title">{{ t.event }}</span> <span class="row-sub">{{ t.place }}</span></span>
+    <span class="row-link">{% for l in t.links %}<a class="chip" href="{{ l.url }}">{{ l.label }}</a> {% endfor %}</span>
+  </li>
+  {%- endfor %}
+</ul>

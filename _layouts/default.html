@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  {% seo %}
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/css/design-' | append: site.design | append: '.css' | relative_url }}">
+</head>
+<body data-page="{{ page.url | slugify | default: 'home' }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="site-title" href="{{ '/' | relative_url }}">{{ site.author.name }}</a>
+      <nav class="site-nav" aria-label="Main">
+        {%- for item in site.nav %}
+        <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {%- endfor %}
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    {%- unless page.hide_title %}
+    {%- assign words = page.title | split: ' ' %}{% assign maxlen = 4 %}{% for w in words %}{% if w.size > maxlen %}{% assign maxlen = w.size %}{% endif %}{% endfor %}
+    <h1 class="page-title" style="--chars: {{ maxlen }}">{{ page.title }}</h1>
+    {%- endunless %}
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© {{ site.time | date: '%Y' }} {{ site.author.name }}</span>
+      <span>Last updated {{ site.time | date: '%B %-d, %Y' }}</span>
+    </div>
+  </footer>
+  {%- if page.scripts %}{% for s in page.scripts %}
+  <script src="{{ s | relative_url }}" defer></script>
+  {%- endfor %}{% endif %}
+</body>
+</html>

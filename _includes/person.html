@@ -1,0 +1,6 @@
+{%- assign m = include.m -%}
+<li class="person">
+  <span class="person-name">{% if m.url %}<a href="{{ m.url }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</span>
+  {%- if m.years %} <span class="person-years">{{ m.years }}</span>{% endif %}
+  {%- if m.note %} <span class="person-note">{{ m.note }}</span>{% endif %}
+</li>

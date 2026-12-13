@@ -1,0 +1,36 @@
+/* Design A1 — Poster / colour fields: every section is a full-bleed tropical band. */
+@import url("design-a.css");
+
+/* Even larger name */
+.name { font-size: clamp(5.5rem, 19vw, 17rem); }
+
+/* Home sections become full-bleed colour bands */
+[data-page="home"] main > section:not(.hero):not(.prose) {
+  margin: 0 calc(50% - 50vw); padding: 1px calc(50vw - 50% + clamp(1.25rem, 4vw, 3rem)) 4.5rem;
+}
+[data-page="home"] main { padding-bottom: 0; }
+[data-page="home"] main > section h2 { color: var(--ink) !important; font-size: clamp(3rem, 9vw, 7.5rem); margin-top: 3.5rem; }
+[data-page="home"] main > section[aria-labelledby="news-h"] { background: var(--lagoon); }
+[data-page="home"] main > section[aria-labelledby="recent-h"] { background: var(--paper); }
+[data-page="home"] main > section[aria-labelledby="book-h"] { background: var(--ultramarine); color: var(--paper); }
+[data-page="home"] main > section[aria-labelledby="book-h"] h2 { color: var(--mango) !important; }
+[data-page="home"] .highlight { margin-top: 0; border-top: 0; }
+[data-page="home"] section[aria-labelledby="news-h"] .news { border-color: var(--ink); }
+[data-page="home"] section[aria-labelledby="news-h"] .news-item time { color: var(--paper); }
+[data-page="home"] section[aria-labelledby="news-h"] .news-item { border-color: rgba(21,18,26,.55); }
+[data-page="home"] section[aria-labelledby="news-h"] a:hover { color: var(--paper); }
+[data-page="home"] .book-card { background: var(--mango); }
+
+/* Inner pages: the title sits on a full-bleed band whose colour depends on the page */
+main > .page-title {
+  margin: 0 calc(50% - 50vw) 3rem; padding: clamp(3rem, 7vw, 5rem) calc(50vw - 50% + clamp(1.25rem, 4vw, 3rem)) clamp(1.5rem, 3vw, 2.5rem);
+  color: var(--paper); background: var(--flamingo);
+  font-size: clamp(3.25rem, calc(min(100vw - 2.5rem, var(--wide) - 6rem) * 1.9 / var(--chars, 8)), 13rem);
+  border-bottom: 18px solid var(--mango);
+}
+[data-page="publications"] main > .page-title { background: var(--lagoon); color: var(--ink); border-color: var(--flamingo); }
+[data-page="group"] main > .page-title { background: var(--mango); color: var(--ink); border-color: var(--lagoon); }
+[data-page="teaching"] main > .page-title { background: var(--papaya); color: var(--ink); border-color: var(--ultramarine); }
+[data-page="talks"] main > .page-title { background: var(--ultramarine); color: var(--paper); border-color: var(--mango); }
+[data-page="book"] main > .page-title { background: var(--lagoon); color: var(--paper); border-color: var(--papaya); }
+[data-page="bio"] main > .page-title { background: var(--ink); color: var(--mango); border-color: var(--flamingo); }

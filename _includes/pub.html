@@ -1,0 +1,13 @@
+{%- assign p = include.p -%}
+{%- if p.url -%}{%- assign href = p.url -%}{%- elsif p.arxiv -%}{%- capture href %}https://arxiv.org/abs/{{ p.arxiv }}{% endcapture -%}{%- else -%}{%- assign href = nil -%}{%- endif -%}
+<li class="pub" data-key="{{ p.title | slugify }}" data-search="{{ p.title | append: ' ' | append: p.authors | append: ' ' | append: p.venue | append: ' ' | append: p.year | append: ' ' | append: p.note | downcase | escape }}">
+  <p class="pub-title">{% if href %}<a href="{{ href | relative_url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
+  <p class="pub-authors">{{ p.authors | replace: 'Joan Bruna', '<span class="me">Joan Bruna</span>' }}</p>
+  <p class="pub-meta">
+    <span class="venue">{{ p.venue }}</span>
+    {%- if p.note %} <span class="badge{% if p.note contains "Award" or p.note contains "Best" %} badge-award{% endif %}">{{ p.note }}</span>{% endif %}
+    {%- if p.arxiv %} <a class="chip" href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a>{% endif %}
+    {%- if p.url %} <a class="chip" href="{{ p.url | relative_url }}">Paper</a>{% endif %}
+    {%- if p.code %} <a class="chip" href="{{ p.code }}">Code</a>{% endif %}
+  </p>
+</li>

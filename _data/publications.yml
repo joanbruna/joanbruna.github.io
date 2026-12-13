@@ -1,0 +1,770 @@
+# Publications, newest first. One entry per paper.
+# Fields: title, authors (comma-separated, full names), venue, year,
+#         note (optional: Oral / Spotlight / award), arxiv (optional id), url (optional link),
+#         code (optional link to code repository).
+# The page groups entries by `year` and keeps the order of this file within a year.
+
+- title: "The Multiscale Single-Index Model: An MSE Analysis of Online SGD Dynamics"
+  authors: "Gordon Dai, Joan Bruna"
+  venue: "NeurIPS 2026"
+  year: 2026
+  arxiv: "2611.09682"
+
+- title: "Barron Optimal Transport I: Generative Modeling"
+  authors: "Evan Dogariu, Joan Bruna"
+  venue: "Preprint"
+  year: 2026
+  arxiv: "2610.10875"
+
+- title: "Universal Interpolation for Deep Residual Self-Attention Networks"
+  authors: "Sibylle Marcotte, Joan Bruna"
+  venue: "Preprint"
+  year: 2026
+  arxiv: "2610.01981"
+
+- title: "The Multiscale Single-Index Model: A Stylized Model for Hierarchical Feature Learning"
+  authors: "Joan Bruna"
+  venue: "Preprint"
+  year: 2026
+  arxiv: "2607.03347"
+
+- title: "Lost in Tokenization: Fundamental Trade-offs in Graph Tokenization for Transformers"
+  authors: "Maya Bechler-Speicher, Gilad Yehudai, Gil Harari, Clayton Sanford, Amir Globerson, Joan Bruna"
+  venue: "Preprint"
+  year: 2026
+  arxiv: "2605.22471"
+
+- title: "Uniform-in-Time Weak Propagation of Chaos in Shallow Neural Networks"
+  authors: "Margalit Glasgow, Joan Bruna"
+  venue: "NeurIPS 2026"
+  year: 2026
+  note: "Best Paper Runner-Up"
+  arxiv: "2605.22010"
+
+- title: "Geometric Factual Recall in Transformers"
+  authors: "Shauli Ravfogel, Gilad Yehudai, Joan Bruna, Alberto Bietti"
+  venue: "NeurIPS 2026"
+  year: 2026
+  arxiv: "2605.12426"
+
+- title: "Towards Infinitely Long Neural Simulations: Self-Refining Neural Surrogate Models for Dynamical Systems"
+  authors: "Qi Liu, Laure Zanna, Joan Bruna"
+  venue: "Preprint"
+  year: 2026
+  arxiv: "2603.17750"
+
+- title: "Generative Modeling from Black-box Corruptions via Self-Consistent Stochastic Interpolants"
+  authors: "Chirag Modi, Jiequn Han, Eric Vanden-Eijnden, Joan Bruna"
+  venue: "ICLR 2026"
+  year: 2026
+  arxiv: "2512.10857"
+
+- title: "Geometry and Optimization of Shallow Polynomial Networks"
+  authors: "Yossi Arjevani, Joan Bruna, Joe Kileel, Elzbieta Polak, Matthew Trager"
+  venue: "SIAM Journal on Applied Algebra and Geometry"
+  year: 2026
+  arxiv: "2501.06074"
+
+- title: "A functional-space Mean-Field theory of partially-trained three-layer neural networks"
+  authors: "Zhengdao Chen, Eric Vanden-Eijnden, Joan Bruna"
+  venue: "Journal of Machine Learning Research"
+  year: 2026
+  arxiv: "2210.16286"
+
+- title: "Emergence of Linear Truth Encodings in Language Models"
+  authors: "Shauli Ravfogel, Gilad Yehudai, Tal Linzen, Joan Bruna, Alberto Bietti"
+  venue: "NeurIPS 2025"
+  year: 2025
+  arxiv: "2510.15804"
+
+- title: "Axial Neural Networks for Dimension-Free Foundation Models"
+  authors: "Hyunsu Kim, Jonggeon Park, Joan Bruna, Hongseok Yang, Juho Lee"
+  venue: "NeurIPS 2025"
+  year: 2025
+  note: "Spotlight"
+  arxiv: "2510.13665"
+
+- title: "The Generative Leap: Sharp Sample Complexity for Efficiently Learning Gaussian Multi-Index Models"
+  authors: "Alex Damian, Jason D. Lee, Joan Bruna"
+  venue: "NeurIPS 2025"
+  year: 2025
+  note: "Spotlight"
+  arxiv: "2506.05500"
+
+- title: "Compositional Reasoning with Transformers, RNNs, and Chain of Thought"
+  authors: "Gilad Yehudai, Noah Amsel, Joan Bruna"
+  venue: "NeurIPS 2025"
+  year: 2025
+  arxiv: "2503.01544"
+
+- title: "Propagation of Chaos in One-Hidden-Layer Neural Networks beyond Logarithmic Time"
+  authors: "Margalit Glasgow, Denny Wu, Joan Bruna"
+  venue: "COLT 2025"
+  year: 2025
+  arxiv: "2504.13110"
+
+- title: "Survey on Algorithms for Multi-Index Models"
+  authors: "Joan Bruna, Daniel Hsu"
+  venue: "Statistical Science"
+  year: 2025
+  arxiv: "2504.05426"
+
+- title: "Thermalizer: Stable Autoregressive neural emulation of spatio-temporal chaos"
+  authors: "Chris Pedersen, Laure Zanna, Joan Bruna"
+  venue: "ICML 2025"
+  year: 2025
+  arxiv: "2503.18731"
+
+- title: "Benefits of Rank in Attention Layers"
+  authors: "Noah Amsel, Gilad Yehudai, Joan Bruna"
+  venue: "ICLR 2025"
+  year: 2025
+  arxiv: "2407.16153"
+
+- title: "Distributional Associations vs In-Context Reasoning: A Study of Feed-forward and Attention Layers"
+  authors: "Lei Chen, Joan Bruna, Alberto Bietti"
+  venue: "ICLR 2025"
+  year: 2025
+  arxiv: "2406.03068"
+
+- title: "Data-driven Multiscale Modeling for Correcting Dynamical Systems"
+  authors: "Karl Otness, Laure Zanna, Joan Bruna"
+  venue: "Machine Learning: Science and Technology"
+  year: 2025
+  arxiv: "2303.17496"
+
+- title: "Provable Posterior Sampling with Denoising Oracles through Tilted Transport"
+  authors: "Joan Bruna, Jiequn Han"
+  venue: "NeurIPS 2024"
+  year: 2024
+  arxiv: "2407.00745"
+
+- title: "Stochastic Optimal Control Matching"
+  authors: "Carles Domingo-Enrich, Jiequn Han, Brandon Amos, Joan Bruna, Ricky T. Q. Chen"
+  venue: "NeurIPS 2024"
+  year: 2024
+  arxiv: "2312.02027"
+
+- title: "Computational-Statistical Gaps in Gaussian Single-Index Models"
+  authors: "Alex Damian, Loucas Pillaud-Vivien, Jason D. Lee, Joan Bruna"
+  venue: "COLT 2024"
+  year: 2024
+  arxiv: "2403.05529"
+
+- title: "Symmetric Single-Index Learning"
+  authors: "Aaron Zweig, Joan Bruna"
+  venue: "ICLR 2024"
+  year: 2024
+  arxiv: "2310.02117"
+
+- title: "On Learning Gaussian Multi-Index Models with Gradient Flow"
+  authors: "Alberto Bietti, Joan Bruna, Loucas Pillaud-Vivien"
+  venue: "Communications on Pure and Applied Mathematics"
+  year: 2024
+  arxiv: "2310.19793"
+
+- title: "Neural Galerkin Schemes with Active Learning for High-Dimensional Evolution Equations"
+  authors: "Joan Bruna, Benjamin Peherstorfer, Eric Vanden-Eijnden"
+  venue: "Journal of Computational Physics"
+  year: 2024
+  arxiv: "2203.01360"
+
+- title: "A Neural Collapse perspective on feature evolution in graph neural networks"
+  authors: "Vignesh Kothapalli, Tom Tirer, Joan Bruna"
+  venue: "NeurIPS 2023"
+  year: 2023
+  arxiv: "2307.01951"
+  url: "https://proceedings.neurips.cc/paper_files/paper/2023/hash/2dd8a2a8685602586c1173f0b644d0e3-Abstract-Conference.html"
+
+- title: "Inverse Dynamics Pretraining Learns Good Representations for Multitask Imitation"
+  authors: "David Brandfonbrener, Ofir Nachum, Joan Bruna"
+  venue: "NeurIPS 2023"
+  year: 2023
+  arxiv: "2305.16985"
+  url: "https://proceedings.neurips.cc/paper_files/paper/2023/hash/d36dfcdb14473a8526111c221660f2ab-Abstract-Conference.html"
+
+- title: "On Single-Index Models beyond Gaussian Data"
+  authors: "Joan Bruna, Loucas Pillaud-Vivien, Aaron Zweig"
+  venue: "NeurIPS 2023"
+  year: 2023
+  arxiv: "2307.15804"
+
+- title: "Conditionally strongly log-concave generative models"
+  authors: "Florentin Guth, Etienne Lempereur, Joan Bruna, Stéphane Mallat"
+  venue: "ICML 2023"
+  year: 2023
+  arxiv: "2306.00181"
+  url: "https://proceedings.mlr.press/v202/guth23a.html"
+
+- title: "Reliable coarse-grained turbulent simulations through combined offline learning and neural emulation"
+  authors: "Christian Pedersen, Laure Zanna, Joan Bruna, Pavel Perezhogin"
+  venue: "ICML 2023 Workshop on Synergy of Scientific and Machine Learning Modeling"
+  year: 2023
+  arxiv: "2307.13144"
+
+- title: "Data-driven multiscale modeling of subgrid parametrizations in climate models"
+  authors: "Karl Otness, Laure Zanna, Joan Bruna"
+  venue: "ICLR 2023 Workshop on Climate and AI"
+  year: 2023
+  note: "Best ML Paper Award"
+  arxiv: "2303.17496"
+
+- title: "Beyond the Edge of Stability via Two-step Gradient Updates"
+  authors: "Lei Chen, Joan Bruna"
+  venue: "ICML 2023"
+  year: 2023
+  arxiv: "2206.04172"
+
+- title: "Towards Antisymmetric Neural Ansatz Separation"
+  authors: "Aaron Zweig, Joan Bruna"
+  venue: "Preprint"
+  year: 2022
+  arxiv: "2208.03264"
+
+- title: "Learning Single-Index Models with Shallow Neural Networks"
+  authors: "Alberto Bietti, Joan Bruna, Clayton Sanford, Min Jae Song"
+  venue: "NeurIPS 2022"
+  year: 2022
+  arxiv: "2210.15651"
+
+- title: "On Non-Linear Operators for Geometric Deep Learning"
+  authors: "Grégoire Sergeant-Perthuis, Jakob Maier, Joan Bruna, Edouard Oyallon"
+  venue: "NeurIPS 2022"
+  year: 2022
+  arxiv: "2207.03485"
+
+- title: "Exponential Separations in Symmetric Neural Networks"
+  authors: "Aaron Zweig, Joan Bruna"
+  venue: "NeurIPS 2022"
+  year: 2022
+  arxiv: "2206.01266"
+
+- title: "When does return-conditioned supervised learning work for offline reinforcement learning?"
+  authors: "David Brandfonbrener, Alberto Bietti, Jacob Buckman, Romain Laroche, Joan Bruna"
+  venue: "NeurIPS 2022"
+  year: 2022
+  arxiv: "2206.01079"
+
+- title: "Lattice-based methods surpass sum-of-squares in clustering"
+  authors: "Ilias Zadik, Min Jae Song, Alexander S. Wein, Joan Bruna"
+  venue: "COLT 2022"
+  year: 2022
+  arxiv: "2112.03898"
+  url: "https://proceedings.mlr.press/v178/zadik22a.html"
+
+- title: "On Feature Learning in Neural Networks with Global Convergence Guarantees"
+  authors: "Zhengdao Chen, Eric Vanden-Eijnden, Joan Bruna"
+  venue: "ICLR 2022"
+  year: 2022
+  arxiv: "2204.10782"
+
+- title: "Extended Unconstrained Features Models for exploring deep Neural Collapse"
+  authors: "Tom Tirer, Joan Bruna"
+  venue: "ICML 2022"
+  year: 2022
+  arxiv: "2202.08087"
+
+- title: "Neural Fields as Learnable Kernels for 3D reconstruction"
+  authors: "Francis Williams, Zan Gojcic, Sameh Khamis, Denis Zorin, Joan Bruna, Sanja Fidler, Or Litany"
+  venue: "CVPR 2022"
+  year: 2022
+  arxiv: "2111.13674"
+  url: "https://openaccess.thecvf.com/content/CVPR2022/papers/Williams_Neural_Fields_As_Learnable_Kernels_for_3D_Reconstruction_CVPR_2022_paper.pdf"
+
+- title: "Cartoon Explanations of Image Classifiers"
+  authors: "Stefan Kolek, Duc Anh Nguyen, Ron Levie, Joan Bruna, Gitta Kutyniok"
+  venue: "ECCV 2022"
+  year: 2022
+  note: "Oral"
+  arxiv: "2110.03485"
+
+- title: "Depth Separation Beyond Radial Functions"
+  authors: "Luca Venturi, Samy Jelassi, Tristan Ozuch, Joan Bruna"
+  venue: "Journal of Machine Learning Research"
+  year: 2022
+  arxiv: "2102.01621"
+
+- title: "The Scattering Transform"
+  authors: "Joan Bruna"
+  venue: "Book chapter in Mathematical Aspects of Deep Learning, Cambridge University Press"
+  year: 2022
+
+- title: "Dual Training of Energy-Based Models with Overparametrised Shallow Neural Networks"
+  authors: "Carles Domingo-Enrich, Alberto Bietti, Marylou Gabrié, Joan Bruna, Eric Vanden-Eijnden"
+  venue: "Preprint"
+  year: 2021
+  arxiv: "2107.05134"
+
+- title: "Offline RL Without Off-Policy Evaluation"
+  authors: "David Brandfonbrener, William F. Whitney, Rajesh Ranganath, Joan Bruna"
+  venue: "NeurIPS 2021"
+  year: 2021
+  note: "Spotlight"
+  arxiv: "2106.08909"
+
+- title: "On the Sample Complexity of Learning under Invariance and Geometric Stability"
+  authors: "Alberto Bietti, Luca Venturi, Joan Bruna"
+  venue: "NeurIPS 2021"
+  year: 2021
+  arxiv: "2106.07148"
+
+- title: "On the Cryptographic Hardness of Learning Single Periodic Neurons"
+  authors: "Min Jae Song, Ilias Zadik, Joan Bruna"
+  venue: "NeurIPS 2021"
+  year: 2021
+  arxiv: "2106.10744"
+
+- title: "An Extensible Benchmark Suite for Learning to Simulate Physical Systems"
+  authors: "Karl Otness, Arvi Gjoka, Joan Bruna, Daniele Panozzo, Benjamin Peherstorfer, Teseo Schneider, Denis Zorin"
+  venue: "NeurIPS 2021 Datasets and Benchmarks Track"
+  year: 2021
+  arxiv: "2108.07799"
+
+- title: "Learning the Relevant Substructures for Tasks on Graph Data"
+  authors: "Lei Chen, Zhengdao Chen, Joan Bruna"
+  venue: "ICASSP 2021"
+  year: 2021
+
+- title: "Kernel-Based Smoothness Analysis of Residual Networks"
+  authors: "Tom Tirer, Joan Bruna, Raja Giryes"
+  venue: "MSML 2021"
+  year: 2021
+  arxiv: "2009.10008"
+
+- title: "Neural Splines: Fitting 3D surfaces with Infinitely-Wide Neural Networks"
+  authors: "Francis Williams, Matthew Trager, Joan Bruna, Denis Zorin"
+  venue: "CVPR 2021"
+  year: 2021
+  note: "Oral"
+  arxiv: "2006.13782"
+
+- title: "On Energy-Based Models with Overparametrised Shallow Neural Networks"
+  authors: "Carles Domingo-Enrich, Alberto Bietti, Eric Vanden-Eijnden, Joan Bruna"
+  venue: "ICML 2021"
+  year: 2021
+  arxiv: "2104.07531"
+
+- title: "A Functional Perspective on Learning Symmetric Functions with Neural Networks"
+  authors: "Aaron Zweig, Joan Bruna"
+  venue: "ICML 2021"
+  year: 2021
+  arxiv: "2008.06952"
+
+- title: "Offline Contextual Bandits with Overparameterized Models"
+  authors: "David Brandfonbrener, William F. Whitney, Rajesh Ranganath, Joan Bruna"
+  venue: "ICML 2021"
+  year: 2021
+  arxiv: "2006.15368"
+
+- title: "On Graph Neural Networks versus Graph-Augmented MLPs"
+  authors: "Lei Chen, Zhengdao Chen, Joan Bruna"
+  venue: "ICLR 2021"
+  year: 2021
+  arxiv: "2010.15116"
+
+- title: "Continuous LWE"
+  authors: "Joan Bruna, Oded Regev, Min Jae Song, Yi Tang"
+  venue: "STOC 2021"
+  year: 2021
+  arxiv: "2005.09595"
+
+- title: "A permutation-equivariant Neural Network architecture for auction design"
+  authors: "Jad Rahme, Samy Jelassi, Joan Bruna, S. Matthew Weinberg"
+  venue: "AAAI 2021"
+  year: 2021
+  arxiv: "2003.01497"
+
+- title: "Adaptive Test Allocation for Outbreak Detection and Tracking in Social Contact Networks"
+  authors: "Pau Batlle, Joan Bruna, Carlos Fernandez-Granda, Victor M. Preciado"
+  venue: "SIAM Journal on Control and Optimization"
+  year: 2020
+  arxiv: "2011.01998"
+
+- title: "Depth Separation for reduced Deep Networks in nonlinear model reduction: Distilling Shock Waves in nonlinear hyperbolic problems"
+  authors: "Donsub Rim, Luca Venturi, Joan Bruna, Benjamin Peherstorfer"
+  venue: "Preprint"
+  year: 2020
+  arxiv: "2007.13977"
+
+- title: "On Sparsity in Overparametrised Shallow ReLU Networks"
+  authors: "Jaume de Dios, Joan Bruna"
+  venue: "Preprint"
+  year: 2020
+  arxiv: "2006.10225"
+
+- title: "A New Approach to Observational Cosmology using the Scattering Transform"
+  authors: "Sihao Cheng, Yuan-Sen Ting, Brice Ménard, Joan Bruna"
+  venue: "Monthly Notices of the Royal Astronomical Society"
+  year: 2020
+  note: "IAA Outstanding Publication Award"
+  arxiv: "2006.08561"
+
+- title: "Stability Properties of Graph Neural Networks"
+  authors: "Fernando Gama, Joan Bruna, Alejandro Ribeiro"
+  venue: "IEEE Transactions on Signal Processing"
+  year: 2020
+  arxiv: "1905.04497"
+  url: "https://ieeexplore.ieee.org/abstract/document/9206091"
+
+- title: "A Dynamical Central Limit Theorem for Shallow Neural Networks"
+  authors: "Zhengdao Chen, Grant M. Rotskoff, Joan Bruna, Eric Vanden-Eijnden"
+  venue: "NeurIPS 2020"
+  year: 2020
+  arxiv: "2008.09623"
+
+- title: "Can Graph Neural Networks Count Substructures?"
+  authors: "Zhengdao Chen, Lei Chen, Soledad Villar, Joan Bruna"
+  venue: "NeurIPS 2020"
+  year: 2020
+  arxiv: "2002.04025"
+
+- title: "A mean-field analysis of two-player zero-sum games"
+  authors: "Carles Domingo-Enrich, Samy Jelassi, Arthur Mensch, Grant Rotskoff, Joan Bruna"
+  venue: "NeurIPS 2020"
+  year: 2020
+  arxiv: "2002.06277"
+
+- title: "IDEAL: Inexact Decentralized Accelerated Augmented Lagrangian Method"
+  authors: "Yossi Arjevani, Joan Bruna, Bugra Can, Mert Gürbüzbalaban, Stefanie Jegelka, Hongzhou Lin"
+  venue: "NeurIPS 2020"
+  year: 2020
+  note: "Spotlight"
+  arxiv: "2006.06733"
+
+- title: "In-Distribution Interpretability for Challenging Modalities"
+  authors: "Cosmas Heiß, Ron Levie, Cinjon Resnick, Gitta Kutyniok, Joan Bruna"
+  venue: "ICML 2020 Workshop on Interpretability"
+  year: 2020
+  arxiv: "2007.00758"
+
+- title: "Stability of Graph Neural Networks to Relative Perturbations"
+  authors: "Fernando Gama, Joan Bruna, Alejandro Ribeiro"
+  venue: "ICASSP 2020"
+  year: 2020
+  arxiv: "1910.09655"
+
+- title: "Provably Efficient Third-Person Imitation from Offline Observation"
+  authors: "Aaron Zweig, Joan Bruna"
+  venue: "UAI 2020"
+  year: 2020
+  arxiv: "2002.12446"
+
+- title: "Extragradient with player sampling for faster Nash equilibrium finding"
+  authors: "Carles Domingo Enrich, Samy Jelassi, Carles Domingo-Enrich, Damien Scieur, Arthur Mensch, Joan Bruna"
+  venue: "ICML 2020"
+  year: 2020
+  arxiv: "1905.12363"
+
+- title: "Pure and Spurious Critical Points: a Geometric Study of Linear Networks"
+  authors: "Matthew Trager, Kathlén Kohn, Joan Bruna"
+  venue: "ICLR 2020"
+  year: 2020
+  arxiv: "1910.01671"
+
+- title: "Geometric Insights into the Convergence of Nonlinear TD Learning"
+  authors: "David Brandfonbrener, Joan Bruna"
+  venue: "ICLR 2020"
+  year: 2020
+  arxiv: "1905.12185"
+
+- title: "Kymatio: Scattering Transforms in Python"
+  authors: "Mathieu Andreux, Tomás Angles, Georgios Exarchakis, Roberto Leonarduzzi, Gaspar Rochette, Louis Thiry, John Zarka, Stéphane Mallat, Joakim Andén, Eugene Belilovsky, Joan Bruna, Vincent Lostanlen, Muawiz Chaudhary, Matthew J. Hirn, Edouard Oyallon, Sixin Zhang, Carmine Cella, Michael Eickenberg"
+  venue: "Journal of Machine Learning Research"
+  year: 2020
+  arxiv: "1812.11214"
+  code: "https://github.com/kymatio/kymatio"
+
+- title: "Probing the State of the Art: A Critical Look at Visual Representation Evaluation"
+  authors: "Cinjon Resnick, Zeping Zhan, Joan Bruna"
+  venue: "Preprint"
+  year: 2019
+  arxiv: "1912.00215"
+
+- title: "Smaller Embeddings for Large Scale Knowledge Base Completion"
+  authors: "Timothée Lacroix, Guillaume Obozinski, Joan Bruna, Nicolas Usunier"
+  venue: "Preprint"
+  year: 2019
+
+- title: "Attributed Random Walk as Matrix Factorization"
+  authors: "Lei Chen, Shunwang Gong, Michael Bronstein, Joan Bruna"
+  venue: "NeurIPS 2019 Graph Representation Learning Workshop"
+  year: 2019
+
+- title: "Spurious Valleys in One-hidden-layer Neural Network Optimization Landscapes"
+  authors: "Luca Venturi, Afonso S. Bandeira, Joan Bruna"
+  venue: "Journal of Machine Learning Research"
+  year: 2019
+  arxiv: "1802.06384"
+  url: "https://jmlr.org/papers/volume20/18-674/18-674.pdf"
+
+- title: "Gradient Dynamics of Univariate ReLU Networks"
+  authors: "Francis Williams, Matthew Trager, Claudio Silva, Daniele Panozzo, Denis Zorin, Joan Bruna"
+  venue: "NeurIPS 2019"
+  year: 2019
+  arxiv: "1906.07842"
+
+- title: "Finding the Needle in the Haystack with Convolutions: on the benefits of architectural Bias"
+  authors: "Stéphane d'Ascoli, Levent Sagun, Joan Bruna, Giulio Biroli"
+  venue: "NeurIPS 2019"
+  year: 2019
+  arxiv: "1906.06766"
+
+- title: "Stability of Graph Scattering Transforms"
+  authors: "Fernando Gama, Joan Bruna, Alejandro Ribeiro"
+  venue: "NeurIPS 2019"
+  year: 2019
+  arxiv: "1906.04784"
+
+- title: "On the Equivalence between Graph Isomorphism Testing and Function Approximation with GNNs"
+  authors: "Zhengdao Chen, Soledad Villar, Lei Chen, Joan Bruna"
+  venue: "NeurIPS 2019"
+  year: 2019
+  arxiv: "1905.12560"
+
+- title: "On the Expressive Power of Deep Polynomial Neural Networks"
+  authors: "Joe Kileel, Matthew Trager, Joan Bruna"
+  venue: "NeurIPS 2019"
+  year: 2019
+  arxiv: "1905.12207"
+
+- title: "Approximating Orthogonal Matrices with Effective Givens Factorization"
+  authors: "Thomas Frerix, Joan Bruna"
+  venue: "ICML 2019"
+  year: 2019
+  arxiv: "1905.05796"
+
+- title: "Global Convergence of Neuron Birth-Death Dynamics"
+  authors: "Grant Rotskoff, Samy Jelassi, Joan Bruna, Eric Vanden-Eijnden"
+  venue: "ICML 2019"
+  year: 2019
+  arxiv: "1902.01843"
+
+- title: "Geometric Deep Prior for Surface Reconstruction"
+  authors: "Francis Williams, Teseo Schneider, Claudio Silva, Denis Zorin, Joan Bruna, Daniele Panozzo"
+  venue: "CVPR 2019"
+  year: 2019
+  arxiv: "1811.10943"
+
+- title: "Diffusion Scattering Transforms on Graphs"
+  authors: "Fernando Gama, Alejandro Ribeiro, Joan Bruna"
+  venue: "ICLR 2019"
+  year: 2019
+  arxiv: "1806.08829"
+
+- title: "Supervised Community Detection with Non-backtracking Graph Neural Networks"
+  authors: "Zhengdao Chen, Xiang Li, Joan Bruna"
+  venue: "ICLR 2019"
+  year: 2019
+  arxiv: "1705.08415"
+
+- title: "Multiscale Sparse Microcanonical Models"
+  authors: "Joan Bruna, Stephane Mallat"
+  venue: "Mathematical Statistics and Learning"
+  year: 2019
+  arxiv: "1801.02013"
+
+- title: "Graph Neural Networks for IceCube Signal Classification"
+  authors: "Nicholas Choma, Federico Monti, Lisa Gerhardt, Tomasz Palczewski, Zahra Ronaghi,  Prabhat, Wahid Bhimji, Michael M. Bronstein, Spencer R. Klein, Joan Bruna"
+  venue: "ICMLA 2018"
+  year: 2018
+  note: "Oral, Best Paper Award"
+  arxiv: "1809.06166"
+
+- title: "Pommerman: A multi-agent playground"
+  authors: "Cinjon Resnick, Wes Eldridge, David Ha, Denny Britz, Jakob Foerster, Julian Togelius, Kyunghyun Cho, Joan Bruna"
+  venue: "AIIDE 2018 Workshop"
+  year: 2018
+  note: "Oral"
+  arxiv: "1809.07124"
+
+- title: "Backplay: “Man muss immer umkehren”"
+  authors: "Cinjon Resnick, Roberta Raileanu, Sanyam Kapoor, Alexander Peysakhovich, Kyunghyun Cho, Joan Bruna"
+  venue: "Preprint"
+  year: 2018
+  arxiv: "1807.06919"
+
+- title: "Planning with Arithmetic and Geometric Attributes"
+  authors: "David Folqué, Sainbayar Sukhbaatar, Arthur Szlam, Joan Bruna"
+  venue: "ICML 2018 Workshop"
+  year: 2018
+  arxiv: "1809.02031"
+
+- title: "Surface Networks"
+  authors: "Ilya Kostrikov, Zhongshi Jiang, Daniele Panozzo, Denis Zorin, Joan Bruna"
+  venue: "CVPR 2018"
+  year: 2018
+  note: "Oral"
+  arxiv: "1705.10819"
+
+- title: "Divide and Conquer Networks"
+  authors: "Alex Nowak-Vila, David Folqué, Joan Bruna"
+  venue: "ICLR 2018"
+  year: 2018
+  arxiv: "1611.02401"
+
+- title: "Few-Shot Learning with Graph Neural Networks"
+  authors: "Victor Garcia, Joan Bruna"
+  venue: "ICLR 2018"
+  year: 2018
+  arxiv: "1711.04043"
+
+- title: "Neural Message Passing for Jet Physics"
+  authors: "Isaac Henrion, Johann Brehmer, Joan Bruna, Kyunghyun Cho, Kyle Cranmer, Gilles Louppe, Gaspar Rochette"
+  venue: "NeurIPS 2017 Workshop on Deep Learning for Physical Sciences"
+  year: 2017
+
+- title: "Mathematics of Deep Learning"
+  authors: "Rene Vidal, Joan Bruna, Raja Giryes, Stefano Soatto"
+  venue: "IEEE CDC 2017"
+  year: 2017
+  arxiv: "1712.04741"
+
+- title: "A Note on Learning Algorithms for Quadratic Assignment with Graph Neural Networks"
+  authors: "Alex Nowak, Soledad Villar, Afonso S. Bandeira, Joan Bruna"
+  venue: "ICML 2017 PADL Workshop"
+  year: 2017
+  arxiv: "1706.07450"
+
+- title: "Topology and Geometry of Half-Rectified Networks Optimization"
+  authors: "C. Daniel Freeman, Joan Bruna"
+  venue: "ICLR 2017"
+  year: 2017
+  arxiv: "1611.01540"
+
+- title: "Geometric Deep Learning: going beyond Euclidean Data"
+  authors: "Michael M. Bronstein, Joan Bruna, Yann LeCun, Arthur Szlam, Pierre Vandergheynst"
+  venue: "IEEE Signal Processing Magazine"
+  year: 2017
+  arxiv: "1611.08097"
+
+- title: "Inverse Problems with Invariant Multiscale Statistics"
+  authors: "Ivan Dokmanić, Joan Bruna, Stéphane Mallat, Maarten de Hoop"
+  venue: "SPARS 2017"
+  year: 2017
+  note: "Oral"
+  arxiv: "1609.05502"
+
+- title: "Understanding Trainable Sparse Coding via Matrix Factorization"
+  authors: "Thomas Moreau, Joan Bruna"
+  venue: "ICLR 2017"
+  year: 2017
+  arxiv: "1609.00285"
+
+- title: "Super-Resolution with Deep Convolutional Sufficient Statistics"
+  authors: "Joan Bruna, Pablo Sprechmann, Yann LeCun"
+  venue: "ICLR 2016"
+  year: 2016
+  arxiv: "1511.05666"
+
+- title: "A Mathematical Motivation for Complex-Valued Convolutional Networks"
+  authors: "Joan Bruna, Soumith Chintala, Yann LeCun, Serkan Piantino, Arthur Szlam, Mark Tygert"
+  venue: "Neural Computation"
+  year: 2016
+  arxiv: "1503.03438"
+
+- title: "Deep Convolutional Networks on Graph-Structured Data"
+  authors: "Mikael Henaff, Joan Bruna, Yann LeCun"
+  venue: "Preprint"
+  year: 2015
+  arxiv: "1506.05163"
+
+- title: "Unsupervised Learning of Spatiotemporally Coherent Metrics"
+  authors: "Ross Goroshin, Joan Bruna, Jonathan Tompson, David Eigen, Yann LeCun"
+  venue: "ICCV 2015"
+  year: 2015
+  arxiv: "1412.6056"
+
+- title: "Video (language) modeling: a baseline for generative models of natural videos"
+  authors: "MarcAurelio Ranzato, Arthur Szlam, Joan Bruna, Michael Mathieu, Ronan Collobert, Sumit Chopra"
+  venue: "Preprint"
+  year: 2015
+  arxiv: "1412.6604"
+
+- title: "Training Convolutional Networks with Noisy Labels"
+  authors: "Sainbayar Sukhbaatar, Joan Bruna, Manohar Paluri, Lubomir Bourdev, Rob Fergus"
+  venue: "ICLR 2015 Workshop"
+  year: 2015
+  arxiv: "1406.2080"
+
+- title: "Source Separation with Scattering Non-negative Matrix Factorization"
+  authors: "Joan Bruna, Pablo Sprechmann, Yann LeCun"
+  venue: "ICASSP 2015"
+  year: 2015
+
+- title: "Exploiting Linear Structure within Convolutional Networks for Efficient Evaluation"
+  authors: "Remi Denton, Wojciech Zaremba, Joan Bruna, Yann LeCun, Rob Fergus"
+  venue: "NeurIPS 2014"
+  year: 2014
+  arxiv: "1404.0736"
+
+- title: "Intriguing Properties of Neural Networks"
+  authors: "Christian Szegedy, Wojciech Zaremba, Ilya Sutskever, Joan Bruna, Dumitru Erhan, Ian Goodfellow, Rob Fergus"
+  venue: "ICLR 2014"
+  year: 2014
+  arxiv: "1312.6199"
+
+- title: "Spectral Networks and Locally Connected Networks on Graphs"
+  authors: "Joan Bruna, Wojciech Zaremba, Arthur Szlam, Yann LeCun"
+  venue: "ICLR 2014"
+  year: 2014
+  arxiv: "1312.6203"
+
+- title: "Signal Recovery from Pooling Representations"
+  authors: "Joan Bruna, Arthur Szlam, Yann LeCun"
+  venue: "ICML 2014"
+  year: 2014
+  arxiv: "1311.4025"
+
+- title: "Intermittent Process Analysis with Scattering Moments"
+  authors: "Joan Bruna, Stéphane Mallat, Emmanuel Bacry, Jean-François Muzy"
+  venue: "Annals of Statistics"
+  year: 2014
+  arxiv: "1311.4104"
+
+- title: "Blind Deconvolution with Non-local Sparsity Reweighting"
+  authors: "Dilip Krishnan, Joan Bruna, Rob Fergus"
+  venue: "Preprint"
+  year: 2013
+  arxiv: "1311.4029"
+
+- title: "Audio Texture Synthesis with Scattering Moments"
+  authors: "Joan Bruna, Stéphane Mallat"
+  venue: "Preprint"
+  year: 2013
+  arxiv: "1311.0407"
+
+- title: "Learning Stable Group Invariant Representations with Convolutional Networks"
+  authors: "Joan Bruna, Arthur Szlam, Yann LeCun"
+  venue: "ICLR 2013 Workshop"
+  year: 2013
+  arxiv: "1301.3537"
+
+- title: "Scattering Representations for Recognition"
+  authors: "Joan Bruna"
+  venue: "PhD Thesis, École Polytechnique"
+  year: 2012
+  url: "https://pastel.archives-ouvertes.fr/pastel-00905109/"
+
+- title: "Invariant Scattering Convolutional Networks"
+  authors: "Joan Bruna, Stéphane Mallat"
+  venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+  year: 2012
+  arxiv: "1203.1513"
+
+- title: "Classification with Scattering Operators"
+  authors: "Joan Bruna, Stéphane Mallat"
+  venue: "CVPR 2011"
+  year: 2011
+  arxiv: "1011.3023"
+
+- title: "Classification with Invariant Scattering Representations"
+  authors: "Joan Bruna, Stéphane Mallat"
+  venue: "IEEE IVMSP Workshop 2011"
+  year: 2011
+  arxiv: "1112.1120"
+
+- title: "Geometric Models with Co-occurrence Groups"
+  authors: "Joan Bruna, Stéphane Mallat"
+  venue: "ESANN 2010"
+  year: 2010
+  arxiv: "1101.5766"

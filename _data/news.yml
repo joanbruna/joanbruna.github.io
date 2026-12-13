@@ -1,0 +1,40 @@
+# News, newest first. `date` is YYYY-MM (or YYYY-MM-DD); `text` is Markdown.
+- date: 2026-12
+  text: >-
+    [Uniform-in-Time Weak Propagation of Chaos in Shallow Neural Networks](https://arxiv.org/abs/2605.22010),
+    with Margalit Glasgow, received a **NeurIPS 2026 Best Paper Runner-Up** award.
+    [Announcement](https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/).
+
+- date: 2026-11
+  text: >-
+    Launch of [MAIC](https://maic.courant.nyu.edu/), the Center for Mathematics and AI at Courant,
+    which I co-direct with Vlad Vicol.
+    [Announcement](https://math.nyu.edu/dynamic/news/109/).
+
+- date: 2026-09
+  text: >-
+    Three papers accepted at NeurIPS 2026, on propagation of chaos in shallow networks,
+    geometric factual recall in transformers, and SGD dynamics in the multiscale single-index model.
+
+- date: 2026
+  text: >-
+    Welcome to Sibylle Marcotte, who joined the group this year.
+    Congratulations to Gilad Yehudai on completing his postdoc!
+
+- date: 2026-01
+  text: >-
+    [Generative Modeling from Black-box Corruptions via Self-Consistent Stochastic Interpolants](https://arxiv.org/abs/2512.10857)
+    accepted at ICLR 2026.
+
+- date: 2025-09
+  text: >-
+    Four papers accepted at NeurIPS 2025, including two spotlights.
+
+- date: 2025-09
+  text: >-
+    Starting a sabbatical year at the [Flatiron Institute](https://www.simonsfoundation.org/flatiron/)
+    (Center for Computational Mathematics). Welcome to Qi Liu, who joins the group as a PhD student.
+
+- date: 2025-05
+  text: >-
+    Papers accepted at COLT 2025 and ICML 2025.
