@@ -6,7 +6,22 @@
   <meta name="color-scheme" content="light dark">
   {% seo %}
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
-  <link rel="stylesheet" href="{{ '/assets/css/design-' | append: site.design | append: '.css' | relative_url }}">
+  <link id="design-css" rel="stylesheet" href="{{ '/assets/css/design-' | append: site.design | append: '.css' | relative_url }}">
+  <script>
+    /* Design preview: ?design=a1 (or a, a2, b) switches the stylesheet for this browser tab. */
+    (function () {
+      try {
+        var ok = ['a', 'a1', 'a2', 'b'], q = new URLSearchParams(location.search).get('design');
+        if (q === 'off') sessionStorage.removeItem('design');
+        else if (ok.indexOf(q) > -1) sessionStorage.setItem('design', q);
+        var d = sessionStorage.getItem('design');
+        if (d && ok.indexOf(d) > -1) {
+          document.getElementById('design-css').href = '{{ "/assets/css/design-" | relative_url }}' + d + '.css';
+          document.documentElement.setAttribute('data-preview', d);
+        }
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body data-page="{{ page.url | slugify | default: 'home' }}">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -35,6 +50,24 @@
       <span>Last updated {{ site.time | date: '%B %-d, %Y' }}</span>
     </div>
   </footer>
+  <script>
+    (function () {
+      var d = document.documentElement.getAttribute('data-preview');
+      if (!d) return;
+      var bar = document.createElement('div');
+      bar.setAttribute('style', 'position:fixed;right:12px;bottom:12px;z-index:99;display:flex;gap:6px;align-items:center;' +
+        'font:700 13px/1 Helvetica Neue,Helvetica,Arial,sans-serif;background:#15121a;color:#fff;padding:8px 10px;border-radius:999px;box-shadow:0 4px 18px rgba(0,0,0,.25)');
+      bar.innerHTML = '<span style="opacity:.7;padding:0 4px">Design</span>';
+      ['a1', 'a2'].forEach(function (k) {
+        var b = document.createElement('a');
+        b.href = '?design=' + k; b.textContent = k.toUpperCase();
+        b.setAttribute('style', 'color:' + (k === d ? '#15121a' : '#fff') + ';background:' + (k === d ? '#ffb400' : 'transparent') +
+          ';text-decoration:none;padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.35)');
+        bar.appendChild(b);
+      });
+      document.body.appendChild(bar);
+    })();
+  </script>
   {%- if page.scripts %}{% for s in page.scripts %}
   <script src="{{ s | relative_url }}" defer></script>
   {%- endfor %}{% endif %}
