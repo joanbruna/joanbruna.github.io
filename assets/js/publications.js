@@ -71,7 +71,7 @@
   }
 
   function render() {
-    var W = box.clientWidth, H = Math.round(W > 720 ? W * 0.58 : W * 1.15);
+    var W = box.clientWidth, H = Math.round(W > 720 ? W * 0.58 : W * 0.95);
     var pad = W > 720 ? 46 : 26;
     box.innerHTML = '';
     var svg = document.createElementNS(svgNS, 'svg');
@@ -94,7 +94,7 @@
       a.setAttribute('class', 'pm-dot');
       a.setAttribute('aria-label', p.title + '. ' + p.venue + ', ' + p.year + '.');
       var c = document.createElementNS(svgNS, 'circle');
-      var r = (W > 720 ? 4.5 : 3.6) + 2.4 * Math.log10(1 + p.citations);
+      var r = W > 720 ? 4.5 + 2.4 * Math.log10(1 + p.citations) : 2.6 + 1.5 * Math.log10(1 + p.citations);
       c.setAttribute('cx', X(p.x).toFixed(1)); c.setAttribute('cy', Y(p.y).toFixed(1)); c.setAttribute('r', r.toFixed(1));
       c.setAttribute('fill', state.colorBy === 'theme' ? themeColor(p.theme) : yearColor(p.year, y0, y1));
       a.appendChild(c);
@@ -117,31 +117,43 @@
       });
     });
 
-    // theme labels, nudged apart so they do not overlap
-    var labels = mapData.themes.map(function (t) {
-      return { t: t, x: X(t.x), y: Y(t.y) - 14, w: Math.min(W * 0.32, t.name.length * (W > 720 ? 7.6 : 6.4)), h: W > 720 ? 15 : 13 };
+    svg.appendChild(gDots); svg.appendChild(gLabels);
+    box.appendChild(svg);
+
+    // theme labels: measure the real text, then nudge apart so they do not overlap
+    // on phones the legend below names the themes; label only the selected one on the map
+    var labels = mapData.themes.filter(function (t) { return W >= 560 || state.theme === t.id; }).map(function (t) {
+      var tx = document.createElementNS(svgNS, 'text');
+      tx.setAttribute('text-anchor', 'middle');
+      tx.setAttribute('class', 'pm-label' + (state.theme === t.id ? ' is-active' : ''));
+      tx.textContent = t.name;
+      gLabels.appendChild(tx);
+      var bb = tx.getBBox();
+      return { t: t, el: tx, x: X(t.x), y: Y(t.y) - 14, w: bb.width || t.name.length * 7.6, h: bb.height || 15 };
     });
-    for (var it = 0; it < 60; it++) {
+    function clamp(L) {
+      L.x = Math.max(pad / 2 + L.w / 2, Math.min(W - pad / 2 - L.w / 2, L.x));
+      L.y = Math.max(pad / 2 + L.h, Math.min(H - 8, L.y));
+    }
+    labels.forEach(clamp);
+    for (var it = 0; it < 80; it++) {
+      var moved = false;
       labels.forEach(function (a, i) {
         labels.forEach(function (b, j) {
           if (j <= i) return;
-          var ox = (a.w + b.w) / 2 + 8 - Math.abs(a.x - b.x), oy = (a.h + b.h) / 2 + 6 - Math.abs(a.y - b.y);
-          if (ox > 0 && oy > 0) { var s = a.y < b.y ? -1 : 1; a.y += s * oy / 2; b.y -= s * oy / 2; }
+          var ox = (a.w + b.w) / 2 + 10 - Math.abs(a.x - b.x), oy = (a.h + b.h) / 2 + 4 - Math.abs(a.y - b.y);
+          if (ox <= 0 || oy <= 0) return;
+          moved = true;
+          if (ox < oy) { var sx = a.x < b.x ? -1 : 1; a.x += sx * ox / 2; b.x -= sx * ox / 2; }
+          else { var sy = a.y < b.y ? -1 : 1; a.y += sy * oy / 2; b.y -= sy * oy / 2; }
+          clamp(a); clamp(b);
         });
       });
+      if (!moved) break;
     }
     labels.forEach(function (L) {
-      L.x = Math.max(pad + L.w / 2, Math.min(W - pad - L.w / 2, L.x));
-      L.y = Math.max(pad / 2 + L.h, Math.min(H - 8, L.y));
-      var tx = document.createElementNS(svgNS, 'text');
-      tx.setAttribute('x', L.x.toFixed(1)); tx.setAttribute('y', L.y.toFixed(1));
-      tx.setAttribute('text-anchor', 'middle');
-      tx.setAttribute('class', 'pm-label' + (state.theme === L.t.id ? ' is-active' : ''));
-      tx.textContent = L.t.name;
-      gLabels.appendChild(tx);
+      L.el.setAttribute('x', L.x.toFixed(1)); L.el.setAttribute('y', L.y.toFixed(1));
     });
-    svg.appendChild(gDots); svg.appendChild(gLabels);
-    box.appendChild(svg);
     box.appendChild(tip);
     yearKey.hidden = state.colorBy !== 'year';
     if (state.colorBy === 'year') {
@@ -210,8 +222,12 @@
         render();
       });
     });
+    document.getElementById('pubmap-wrap').hidden = false;  // unhide first: render() measures the box
     render();
-    var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(render, 150); });
-    document.getElementById('pubmap-wrap').hidden = false;
+    var rt, lastW = box.clientWidth;
+    window.addEventListener('resize', function () {
+      clearTimeout(rt);
+      rt = setTimeout(function () { if (box.clientWidth !== lastW) { lastW = box.clientWidth; render(); } }, 150);
+    });
   }).catch(function () { /* map is optional: the list still works */ });
 })();

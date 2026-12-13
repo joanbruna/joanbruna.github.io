@@ -1,7 +1,7 @@
 # joanbruna.github.io — maintenance guide
 
 Personal academic website of Joan Bruna, served by GitHub Pages at https://joanbruna.github.io
-(Jekyll, built by GitHub Pages itself from `main`; no CI workflow). Content lives in `_data/*.yml`;
+(Jekyll, built by GitHub Pages itself from `master`; no CI workflow). Content lives in `_data/*.yml`;
 pages are thin templates. Claude maintains the site with a weekly update.
 
 ## Layout
@@ -47,7 +47,7 @@ pages are thin templates. Claude maintains the site with a weekly update.
    summary.
 6. Build and check: `LC_ALL=C.UTF-8 bundle exec jekyll build` (or `jekyll build`) must finish
    without errors. Spot-check `_site/publications/index.html`.
-7. Add a dated entry to `CHANGELOG.md` listing what changed, commit with a clear message, push `main`.
+7. Add a dated entry to `CHANGELOG.md` listing what changed, commit with a clear message, push `master`.
 8. End with a short summary for the user: what was added, what needs their decision.
 
 ## Rules

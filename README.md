@@ -2,7 +2,7 @@
 
 Source of [joanbruna.github.io](https://joanbruna.github.io), the website of Joan Bruna.
 
-The site is built by GitHub Pages (Jekyll) from the `main` branch. Most content lives in `_data/`:
+The site is built by GitHub Pages (Jekyll) from the `master` branch. Most content lives in `_data/`:
 
 - `_data/publications.yml`: publications (newest first)
 - `_data/news.yml`: news

@@ -132,7 +132,10 @@ def main():
     cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
     if not args.no_network:
         fetch_missing(pubs, cache)
-        refresh_citations(cache)
+        try:
+            refresh_citations(cache)
+        except Exception as e:  # rate limits: keep the cached counts
+            print(f"  citation refresh skipped ({e}); using cached counts", file=sys.stderr)
         save(cache)
 
     papers = [p for p in pubs if slug(p["title"]) in cache]
